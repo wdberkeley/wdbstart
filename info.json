@@ -1,0 +1,11 @@
+{
+  "name": "WDBStart",
+  "version": "1.0.0",
+  "title": "WDBStart - Mech Armor Quick Start",
+  "author": "wdberkeley",
+  "contact": "",
+  "homepage": "",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0"],
+  "description": "Start with mech armor, fission reactor, personal roboports, and construction robots. Enables construction ghosts without research. Based on TinyStart-2 by et508 (original by Yehn)."
+}
